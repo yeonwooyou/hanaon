@@ -32,6 +32,18 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+!.env.production.example
+
+# local fallback auth data
+/data/local-users.csv
+
+# local agent/context files
+/.claude/
+/PROJECT_CONTEXT.md
+
+# production runtime
+/backups/
 
 # vercel
 .vercel
